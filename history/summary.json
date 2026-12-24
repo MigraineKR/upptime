@@ -14,7 +14,7 @@
     "timeDay": 1203,
     "timeWeek": 1937,
     "timeMonth": 4876,
-    "timeYear": 3008,
+    "timeYear": 3010,
     "dailyMinutesDown": {
       "2026-03-18": 33,
       "2026-03-19": 76,
@@ -109,7 +109,7 @@
     "timeDay": 1954,
     "timeWeek": 2646,
     "timeMonth": 2328,
-    "timeYear": 2266,
+    "timeYear": 2265,
     "dailyMinutesDown": {}
   },
   {
@@ -118,7 +118,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.migrainecluster.com.ico",
     "slug": "migrainecluster-com",
     "status": "down",
-    "uptime": "59.06%",
+    "uptime": "59.05%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -129,7 +129,8 @@
     "timeMonth": 84,
     "timeYear": 79,
     "dailyMinutesDown": {
-      "2026-12-23": 888,
+      "2026-12-24": 32,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -492,8 +493,7 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2025-12-24": 1440
+      "2025-12-25": 1440
     }
   },
   {
@@ -511,7 +511,7 @@
     "timeDay": 711,
     "timeWeek": 686,
     "timeMonth": 1185,
-    "timeYear": 821,
+    "timeYear": 820,
     "dailyMinutesDown": {
       "2025-12-28": 166,
       "2026-02-09": 160,
@@ -555,7 +555,7 @@
     "timeDay": 463,
     "timeWeek": 438,
     "timeMonth": 472,
-    "timeYear": 506,
+    "timeYear": 507,
     "dailyMinutesDown": {
       "2026-02-15": 470,
       "2026-03-01": 281,
@@ -623,17 +623,17 @@
     "url": "https://clusterbusters.org/",
     "icon": "https://icons.duckduckgo.com/ip3/clusterbusters.org.ico",
     "slug": "clusterbusters-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "50.94%",
-    "uptimeWeek": "88.88%",
-    "uptimeMonth": "95.33%",
+    "uptimeDay": "64.89%",
+    "uptimeWeek": "88.76%",
+    "uptimeMonth": "95.31%",
     "uptimeYear": "97.67%",
     "time": 719,
-    "timeDay": 2082,
-    "timeWeek": 2927,
-    "timeMonth": 1688,
-    "timeYear": 759,
+    "timeDay": 2094,
+    "timeWeek": 2774,
+    "timeMonth": 1658,
+    "timeYear": 760,
     "dailyMinutesDown": {
       "2025-12-28": 20,
       "2026-01-04": 22,
@@ -716,7 +716,8 @@
       "2026-12-19": 78,
       "2026-12-18": 105,
       "2026-12-23": 526,
-      "2026-12-22": 180
+      "2026-12-22": 180,
+      "2026-12-24": 11
     }
   },
   {
@@ -734,7 +735,7 @@
     "timeDay": 503,
     "timeWeek": 464,
     "timeMonth": 488,
-    "timeYear": 582,
+    "timeYear": 581,
     "dailyMinutesDown": {
       "2026-03-31": 71,
       "2026-04-02": 44
@@ -755,7 +756,7 @@
     "timeDay": 348,
     "timeWeek": 368,
     "timeMonth": 425,
-    "timeYear": 580,
+    "timeYear": 581,
     "dailyMinutesDown": {
       "2026-08-11": 139,
       "2026-08-12": 319,
@@ -804,7 +805,7 @@
     "timeDay": 1007,
     "timeWeek": 817,
     "timeMonth": 802,
-    "timeYear": 961,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-08-02": 213,
       "2026-08-03": 36,
@@ -880,7 +881,7 @@
     "timeDay": 722,
     "timeWeek": 708,
     "timeMonth": 698,
-    "timeYear": 636,
+    "timeYear": 637,
     "dailyMinutesDown": {
       "2026-07-26": 71,
       "2026-07-29": 195,
@@ -949,11 +950,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.migraine.org.au.ico",
     "slug": "migraine-org-au",
     "status": "down",
-    "uptime": "89.36%",
+    "uptime": "89.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "9.43%",
-    "uptimeYear": "90.39%",
+    "uptimeYear": "90.28%",
     "time": 144,
     "timeDay": 35,
     "timeWeek": 43,
@@ -991,7 +992,8 @@
       "2026-12-13": 969,
       "2026-12-15": 1399,
       "2026-12-14": 1440,
-      "2026-12-23": 888,
+      "2026-12-24": 32,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1006,19 +1008,18 @@
     "url": "https://headacheaustralia.org.au/",
     "icon": "https://icons.duckduckgo.com/ip3/headacheaustralia.org.au.ico",
     "slug": "headacheaustralia-org-au",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.93%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "97.92%",
     "uptimeYear": "98.36%",
     "time": 1783,
     "timeDay": 1783,
     "timeWeek": 1581,
     "timeMonth": 1608,
-    "timeYear": 1790,
+    "timeYear": 1788,
     "dailyMinutesDown": {
-      "2026-02-21": 22,
       "2026-02-22": 68,
       "2026-02-24": 24,
       "2026-02-25": 113,
@@ -1090,7 +1091,8 @@
       "2026-11-22": 477,
       "2026-11-23": 128,
       "2026-11-27": 520,
-      "2026-12-04": 385
+      "2026-12-04": 385,
+      "2026-12-24": 7
     }
   },
   {
@@ -1108,7 +1110,7 @@
     "timeDay": 332,
     "timeWeek": 355,
     "timeMonth": 337,
-    "timeYear": 618,
+    "timeYear": 619,
     "dailyMinutesDown": {
       "2026-02-28": 33,
       "2026-08-11": 43,
@@ -1132,7 +1134,7 @@
     "timeDay": 1245,
     "timeWeek": 1229,
     "timeMonth": 1296,
-    "timeYear": 1556,
+    "timeYear": 1555,
     "dailyMinutesDown": {
       "2026-11-02": 1202,
       "2026-11-01": 852
@@ -1153,7 +1155,7 @@
     "timeDay": 1444,
     "timeWeek": 1452,
     "timeMonth": 1351,
-    "timeYear": 1492,
+    "timeYear": 1490,
     "dailyMinutesDown": {}
   },
   {
@@ -1171,7 +1173,7 @@
     "timeDay": 1065,
     "timeWeek": 1124,
     "timeMonth": 1016,
-    "timeYear": 1041,
+    "timeYear": 1042,
     "dailyMinutesDown": {
       "2026-08-11": 146,
       "2026-08-12": 307,
@@ -1239,7 +1241,7 @@
     "timeDay": 1868,
     "timeWeek": 1690,
     "timeMonth": 1804,
-    "timeYear": 1840,
+    "timeYear": 1841,
     "dailyMinutesDown": {
       "2026-08-11": 86,
       "2026-08-12": 282,
@@ -1287,7 +1289,7 @@
     "timeDay": 2721,
     "timeWeek": 5680,
     "timeMonth": 6465,
-    "timeYear": 6918,
+    "timeYear": 6928,
     "dailyMinutesDown": {
       "2026-01-07": 24,
       "2026-02-14": 35,
@@ -1322,7 +1324,7 @@
     "timeDay": 750,
     "timeWeek": 704,
     "timeMonth": 756,
-    "timeYear": 870,
+    "timeYear": 869,
     "dailyMinutesDown": {
       "2026-08-11": 108,
       "2026-08-12": 258,
@@ -1410,18 +1412,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.migraineagain.com.ico",
     "slug": "migraineagain-com",
     "status": "down",
-    "uptime": "73.08%",
+    "uptime": "73.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "7.94%",
+    "uptimeYear": "7.83%",
     "time": 182,
     "timeDay": 193,
     "timeWeek": 186,
     "timeMonth": 85,
     "timeYear": 138,
     "dailyMinutesDown": {
-      "2026-12-23": 889,
+      "2026-12-24": 33,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1799,7 +1802,7 @@
     "timeDay": 279,
     "timeWeek": 285,
     "timeMonth": 302,
-    "timeYear": 1325,
+    "timeYear": 1326,
     "dailyMinutesDown": {
       "2026-08-11": 89,
       "2026-08-12": 235,
@@ -2077,7 +2080,7 @@
     "timeDay": 249,
     "timeWeek": 266,
     "timeMonth": 285,
-    "timeYear": 341,
+    "timeYear": 340,
     "dailyMinutesDown": {
       "2026-04-02": 43
     }
@@ -2117,19 +2120,19 @@
     "url": "https://worldheadachesociety.org/",
     "icon": "https://icons.duckduckgo.com/ip3/worldheadachesociety.org.ico",
     "slug": "worldheadachesociety-org",
-    "status": "up",
-    "uptime": "99.14%",
-    "uptimeDay": "83.36%",
-    "uptimeWeek": "90.38%",
+    "status": "down",
+    "uptime": "99.15%",
+    "uptimeDay": "97.65%",
+    "uptimeWeek": "90.36%",
     "uptimeMonth": "95.48%",
-    "uptimeYear": "97.07%",
+    "uptimeYear": "97.11%",
     "time": 865,
     "timeDay": 538,
     "timeWeek": 462,
     "timeMonth": 440,
-    "timeYear": 839,
+    "timeYear": 836,
     "dailyMinutesDown": {
-      "2026-08-01": 340,
+      "2026-08-01": 142,
       "2026-08-02": 448,
       "2026-08-03": 585,
       "2026-08-04": 412,
@@ -2189,7 +2192,8 @@
       "2026-12-18": 100,
       "2026-12-20": 315,
       "2026-12-23": 65,
-      "2026-12-22": 175
+      "2026-12-22": 175,
+      "2026-12-24": 2
     }
   },
   {
@@ -2198,11 +2202,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.patientadvocate.org.ico",
     "slug": "patientadvocate-org",
     "status": "down",
-    "uptime": "92.79%",
+    "uptime": "92.75%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "76.09%",
+    "uptimeYear": "75.98%",
     "time": 763,
     "timeDay": 171,
     "timeWeek": 150,
@@ -2226,7 +2230,8 @@
       "2026-09-19": 376,
       "2026-09-20": 30,
       "2026-09-28": 424,
-      "2026-12-23": 890,
+      "2026-12-24": 34,
+      "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
